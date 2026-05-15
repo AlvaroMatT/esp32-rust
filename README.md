@@ -48,6 +48,21 @@ cargo install esp-generate
 esp-generate --chip esp32s3 nombre_proyecto
 ```
 
+> **Importante:** después de crearlo, añade el proyecto a
+> `.vscode/settings.json` en la raíz, dentro de `rust-analyzer.linkedProjects`:
+>
+> ```json
+> "rust-analyzer.linkedProjects": [
+>     "button/Cargo.toml",
+>     "led/Cargo.toml",
+>     "potenciometro/Cargo.toml",
+>     "nombre_proyecto/Cargo.toml"
+> ]
+> ```
+>
+> Luego reinicia rust-analyzer:
+> `Cmd+Shift+P` → "rust-analyzer: Restart server"
+
 ## Uso
 
 Cada proyecto se compila y flashea de forma independiente:

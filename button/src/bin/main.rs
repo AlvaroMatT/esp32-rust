@@ -5,7 +5,6 @@
 use esp_hal::{Config};
 use esp_backtrace as _;
 esp_bootloader_esp_idf::esp_app_desc!();
-use esp_hal::delay::Delay;
 use esp_hal::gpio::{Level, Input, InputConfig, Output, OutputConfig, Pull};
 use esp_hal::main;
 

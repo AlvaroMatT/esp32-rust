@@ -7,7 +7,7 @@ use esp_hal::Config;
 esp_bootloader_esp_idf::esp_app_desc!();
 use esp_hal::analog::adc::{Adc, AdcConfig, Attenuation};
 use esp_hal::delay::Delay;
-use esp_hal::gpio::{Input, InputConfig, Level, Output, OutputConfig, Pull};
+use esp_hal::gpio::{Level, Output, OutputConfig};
 use esp_hal::main;
 
 #[main]
