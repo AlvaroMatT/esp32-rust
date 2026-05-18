@@ -15,7 +15,7 @@ fn main() -> ! {
     let peripherals = esp_hal::init(Config::default());
     let mut led = Output::new(peripherals.GPIO2, Level::Low, OutputConfig::default());
     let config = InputConfig::default().with_pull(Pull::Up);
-    let mut button = Input::new(peripherals.GPIO0, config);
+    let button = Input::new(peripherals.GPIO0, config);
     loop{
         led.set_low();
 
