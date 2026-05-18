@@ -22,7 +22,7 @@ fn main() -> ! {
     let mut adc = Adc::new(peripherals.ADC1, adc_config);
     loop {
 
-        let sample: u16 = nb::block!(adc.read_oneshot(&mut adc_pin)).unwrap();
+        let sample: u8 = nb::block!(adc.read_oneshot(&mut adc_pin)).unwrap();
         println!("sample: {}", sample);
 
         let delay_ms = ((sample as u32).saturating_sub(1900) * 950 / 2100) + 50;
